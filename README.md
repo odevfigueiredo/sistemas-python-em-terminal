@@ -1,5 +1,7 @@
 # Sistemas Python em terminal
 
+[![Repository quality checks](https://github.com/odevfigueiredo/sistemas-python-em-terminal/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/odevfigueiredo/sistemas-python-em-terminal/actions/workflows/quality.yml)
+
 ## Visão Geral
 Este repositório reúne quatro sistemas completos desenvolvidos em Python para execução em terminal. Os projetos demonstram domínio de estruturas condicionais, laços de repetição, funções, listas, dicionários e controle de fluxo.
 

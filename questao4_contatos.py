@@ -4,8 +4,8 @@ print("Bem vindo a Lista de Contatos do Jonatha Figueiredo")
 
 # Lista de contatos.
 lista_contatos = []
-# Id para começar a contagem iniciando no meu RU.
-id_global = 5476526
+# Identificador sequencial dos contatos desta sessão.
+id_global = 1
 # Importa o módulo copy para copiar os cadastros.
 import copy
 
