@@ -1,3 +1,5 @@
+# Sistemas Python em terminal
+
 ## Visão Geral
 Este repositório reúne quatro sistemas completos desenvolvidos em Python para execução em terminal. Os projetos demonstram domínio de estruturas condicionais, laços de repetição, funções, listas, dicionários e controle de fluxo.
 
@@ -68,3 +70,7 @@ Jonatha Figueiredo
 
 ---
 Projetos ideais para fins acadêmicos, portfólio inicial e prática de lógica em Python.
+
+## Validação e evolução
+
+Exercícios educacionais independentes. Execute com entradas fictícias; testar limites, texto inválido, valores negativos, encerramento e totais. A separação entre lógica e entrada/saída permitirá testes automatizados sem interação no terminal. Não usar dados pessoais reais no cadastro de contatos.
