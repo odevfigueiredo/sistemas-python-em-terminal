@@ -1,78 +1,22 @@
-# Sistemas Python em terminal
+<p align="center">
+  <img src="docs/logo.svg" width="76" alt="" />
+</p>
 
-[![Repository quality checks](https://github.com/odevfigueiredo/sistemas-python-em-terminal/actions/workflows/quality.yml/badge.svg?branch=main)](https://github.com/odevfigueiredo/sistemas-python-em-terminal/actions/workflows/quality.yml)
+<h1 align="center">Python no terminal</h1>
 
-## Visão Geral
-Este repositório reúne quatro sistemas completos desenvolvidos em Python para execução em terminal. Os projetos demonstram domínio de estruturas condicionais, laços de repetição, funções, listas, dicionários e controle de fluxo.
+<p align="center">Quatro exercícios de lógica de programação com menus interativos.</p>
 
----
+<p align="center">
+  <a href="docs/GUIA.md">Guia técnico</a> ·
+  <a href="README.en.md">English</a>
+</p>
 
-## 📌 Questão 1 – Plano de Saúde por Faixa Etária
-Sistema que calcula o valor mensal de um plano de saúde com base na idade do cliente.
+<p align="center">
+  <a href="https://github.com/odevfigueiredo/sistemas-python-em-terminal/actions/workflows/quality.yml"><img src="https://github.com/odevfigueiredo/sistemas-python-em-terminal/actions/workflows/quality.yml/badge.svg?branch=main" alt="Resultado da validação" /></a>
+</p>
 
-### Conceitos Aplicados
-- Condicionais encadeadas (`if/elif`)
-- Entrada e saída de dados
-- Operações matemáticas
+## Os exercícios
 
-### Lógica
-O valor base é multiplicado por um fator percentual definido por faixa etária.
-
----
-
-## 🍕 Questão 2 – Sistema de Pedidos de Pizzaria
-Simula o atendimento de uma pizzaria permitindo múltiplos pedidos em sequência.
-
-### Conceitos Aplicados
-- Laço `while`
-- Validação de entradas
-- Acumulador de valores
-- Estruturas de dados (`dict`)
-
-### Lógica
-O usuário escolhe sabor e tamanho, e o sistema soma os valores até o encerramento do pedido.
-
----
-
-## 🌲 Questão 3 – Sistema de Vendas de Madeireira
-Calcula o valor total de um pedido de madeira considerando tipo, quantidade, desconto e transporte.
-
-### Conceitos Aplicados
-- Funções
-- Tratamento de erros
-- Regras de negócio
-- Cálculo com desconto progressivo
-
-### Lógica
-Cada função é responsável por uma etapa do pedido, garantindo modularidade e clareza.
-
----
-
-## 📇 Questão 4 – Sistema de Gerenciamento de Contatos
-Aplicação CRUD em terminal para cadastro, consulta e remoção de contatos.
-
-### Conceitos Aplicados
-- Listas e dicionários
-- Funções
-- Identificadores únicos
-- Cópia profunda (`deepcopy`)
-
-### Lógica
-O sistema mantém uma lista de contatos em memória, permitindo manipulação completa via menu.
-
----
-
-## ▶️ Como Executar
-```bash
-python nome_do_arquivo.py
-```
-
-## 🧑‍💻 Autor
-Jonatha Figueiredo
-
----
-Projetos ideais para fins acadêmicos, portfólio inicial e prática de lógica em Python.
-
-## Validação e evolução
-
-Exercícios educacionais independentes. Execute com entradas fictícias; testar limites, texto inválido, valores negativos, encerramento e totais. A separação entre lógica e entrada/saída permitirá testes automatizados sem interação no terminal. Não usar dados pessoais reais no cadastro de contatos.
+- Calcule mensalidades por faixa etária e acompanhe o total de um pedido de pizzas.
+- Combine volume, desconto e frete para simular uma venda de madeira.
+- Cadastre, consulte e remova contatos fictícios de uma lista em memória.
